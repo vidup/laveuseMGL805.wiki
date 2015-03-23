@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de la conception d'une machine à laver selon la norme ISO/CEI 29110
+# Conception d'une machine à laver selon la norme ISO/CEI 29110
 
 Ce projet a été réalisé dans le cadre du cours MGL805 avec Claude Laporte durant la session Hiver 2015
 Victor, Moustapha, Diego et moi (Joffrey) étions la compagnie Road Runner et notre client était La société Acme.
